@@ -1,0 +1,8 @@
+command_id: 6F1.612.22588B|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_TIME_AFTER_START: 651.04
+  response: 612F10562588BFE50
+- expected_values:
+    X1_TIME_AFTER_START: 655
+  response: 612F10562588BFFFF

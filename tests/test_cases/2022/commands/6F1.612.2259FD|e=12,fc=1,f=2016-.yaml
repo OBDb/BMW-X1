@@ -1,0 +1,11 @@
+command_id: 6F1.612.2259FD|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    X1_TGT_IGN_ANG_TQ: 10.5
+  response: 612F1046259FD0E
+- expected_values:
+    X1_TGT_IGN_ANG_TQ: 12
+  response: 612F1046259FD10
+- expected_values:
+    X1_TGT_IGN_ANG_TQ: 12.75
+  response: 612F1046259FD11

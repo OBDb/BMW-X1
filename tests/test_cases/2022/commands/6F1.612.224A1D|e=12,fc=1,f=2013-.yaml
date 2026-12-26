@@ -1,0 +1,8 @@
+command_id: 6F1.612.224A1D|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_BRAKE_VACUUM_V: 4.20898
+  response: 612F105624A1D035E
+- expected_values:
+    X1_BRAKE_VACUUM_V: 4.21387
+  response: 612F105624A1D035F

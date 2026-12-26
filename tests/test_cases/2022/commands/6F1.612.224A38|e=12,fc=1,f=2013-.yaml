@@ -1,0 +1,17 @@
+command_id: 6F1.612.224A38|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_NORM_REFERENCE_LEVEL_2: 0
+  response: |-
+    612F11007624A380000
+    612F1214C14FFFFFFFF
+- expected_values:
+    X1_NORM_REFERENCE_LEVEL_2: 0
+  response: |-
+    612F11007624A380000
+    612F12155E4FFFFFFFF
+- expected_values:
+    X1_NORM_REFERENCE_LEVEL_2: 0
+  response: |-
+    612F11007624A380000
+    612F12156FCFFFFFFFF

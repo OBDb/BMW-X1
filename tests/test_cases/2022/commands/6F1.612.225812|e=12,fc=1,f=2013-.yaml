@@ -1,0 +1,11 @@
+command_id: 6F1.612.225812|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_AIR_MASS_METER_FLOW: 9.5
+  response: 612F105625812005F
+- expected_values:
+    X1_AIR_MASS_METER_FLOW: 9.6
+  response: 612F1056258120060
+- expected_values:
+    X1_AIR_MASS_METER_FLOW: 9.8
+  response: 612F1056258120062

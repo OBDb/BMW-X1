@@ -1,0 +1,11 @@
+command_id: 6F1.612.225850|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_SIG_V_ECT_SENS: 58.58398
+  response: 612F1056258502EDE
+- expected_values:
+    X1_SIG_V_ECT_SENS: 62.28516
+  response: 612F10562585031D4
+- expected_values:
+    X1_SIG_V_ECT_SENS: 63.95508
+  response: 612F105625850332A

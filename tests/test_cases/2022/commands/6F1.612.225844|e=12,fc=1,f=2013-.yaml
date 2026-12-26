@@ -1,0 +1,5 @@
+command_id: 6F1.612.225844|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_GEN_1_CHIP_T: 34
+  response: 612F1056258440154

@@ -1,0 +1,11 @@
+command_id: 6F1.612.22587E|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_ENG_T_REFERENCE: -39
+  response: 612F10562587E0C13
+- expected_values:
+    X1_ENG_T_REFERENCE: -39
+  response: 612F10562587E0C22
+- expected_values:
+    X1_ENG_T_REFERENCE: -39
+  response: 612F10562587E0C38

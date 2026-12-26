@@ -1,0 +1,11 @@
+command_id: 6F1.612.225821|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_CTRL_UNIT_T: 20.25
+  response: 612F1046258215B
+- expected_values:
+    X1_CTRL_UNIT_T: 21
+  response: 612F1046258215C
+- expected_values:
+    X1_CTRL_UNIT_T: 22.5
+  response: 612F1046258215E

@@ -1,0 +1,11 @@
+command_id: 6F1.612.22581A|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_INLET_VLV_OPENING: -6.03906
+  response: 612F10562581AFCFB
+- expected_values:
+    X1_INLET_VLV_OPENING: -5.78125
+  response: 612F10562581AFD1C
+- expected_values:
+    X1_INLET_VLV_OPENING: -5.3125
+  response: 612F10562581AFD58
