@@ -1,0 +1,8 @@
+command_id: 6F1.612.22594A|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    X1_FUEL_TANK_LEVEL: 16.5
+  response: 612F10462594A21
+- expected_values:
+    X1_FUEL_TANK_LEVEL: 17
+  response: 612F10462594A22

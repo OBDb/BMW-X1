@@ -1,0 +1,5 @@
+command_id: 6F1.612.224A94|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_SAVED_CAM_TGT_ANG: 1.60156
+  response: 612F105624A9400CD

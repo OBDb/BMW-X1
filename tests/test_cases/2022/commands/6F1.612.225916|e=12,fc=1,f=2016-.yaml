@@ -1,0 +1,8 @@
+command_id: 6F1.612.225916|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    X1_REL_ST_CHG_LOW_V_BAT: 82
+  response: 612F104625916A4
+- expected_values:
+    X1_REL_ST_CHG_LOW_V_BAT: 82.5
+  response: 612F104625916A5

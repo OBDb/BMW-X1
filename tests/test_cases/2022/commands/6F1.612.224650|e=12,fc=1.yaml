@@ -1,0 +1,11 @@
+command_id: 6F1.612.224650|e=12,fc=1
+test_cases:
+- expected_values:
+    X1_4650: 24
+  response: 612F10462465060
+- expected_values:
+    X1_4650: 25.5
+  response: 612F10462465062
+- expected_values:
+    X1_4650: 30
+  response: 612F10462465068

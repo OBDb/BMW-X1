@@ -1,0 +1,11 @@
+command_id: 6F1.612.22594C|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    X1_FUEL_T_SENS_MODEL_OR: -39.75
+  response: 612F10562594C0BD7
+- expected_values:
+    X1_FUEL_T_SENS_MODEL_OR: -39.75
+  response: 612F10562594C0BF5
+- expected_values:
+    X1_FUEL_T_SENS_MODEL_OR: -39
+  response: 612F10562594C0C13

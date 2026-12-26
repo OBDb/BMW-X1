@@ -1,0 +1,5 @@
+command_id: 6F1.612.22581D|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_TGT_CAM_EXH_CLOSING: 1.60156
+  response: 612F10562581D00CD

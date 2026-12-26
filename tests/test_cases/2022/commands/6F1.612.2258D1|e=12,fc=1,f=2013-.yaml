@@ -1,0 +1,5 @@
+command_id: 6F1.612.2258D1|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_ENG_T_SWITCHED_OFF: -39
+  response: 612F1056258D10CD4

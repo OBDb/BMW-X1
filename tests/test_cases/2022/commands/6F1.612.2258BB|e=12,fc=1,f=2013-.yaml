@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258BB|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_VARIABLE_VLV_TIM_MOTOR_CURRENT: 0.23804
+  response: 612F1056258BB0027
+- expected_values:
+    X1_VARIABLE_VLV_TIM_MOTOR_CURRENT: 1.31836
+  response: 612F1056258BB00D8

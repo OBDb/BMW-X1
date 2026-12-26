@@ -1,0 +1,11 @@
+command_id: 6F1.612.225805|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_ENG_T_LINEAR: -39
+  response: 612F1056258050C51
+- expected_values:
+    X1_ENG_T_LINEAR: -39
+  response: 612F1056258050C5F
+- expected_values:
+    X1_ENG_T_LINEAR: -39
+  response: 612F1056258050C7E

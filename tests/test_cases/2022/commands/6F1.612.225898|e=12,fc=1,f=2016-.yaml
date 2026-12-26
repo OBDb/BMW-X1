@@ -1,0 +1,5 @@
+command_id: 6F1.612.225898|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    X1_MACHINE_TGT_V: 14.8
+  response: 612F10562589839D0

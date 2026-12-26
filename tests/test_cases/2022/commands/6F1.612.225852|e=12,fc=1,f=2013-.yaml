@@ -1,0 +1,11 @@
+command_id: 6F1.612.225852|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_BAT_POWER_BATSENS: -0.9
+  response: 612F10562585226E3
+- expected_values:
+    X1_BAT_POWER_BATSENS: -0.82
+  response: 612F10562585226E7
+- expected_values:
+    X1_BAT_POWER_BATSENS: -0.68
+  response: 612F10562585226EE

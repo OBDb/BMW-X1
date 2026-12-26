@@ -1,0 +1,5 @@
+command_id: 6F1.612.2257C1|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_BOOST_P_SENS_AVG: 163.6625
+  response: 612F1056257C13325

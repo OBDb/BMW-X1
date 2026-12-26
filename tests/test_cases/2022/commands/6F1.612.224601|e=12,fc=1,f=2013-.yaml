@@ -1,0 +1,11 @@
+command_id: 6F1.612.224601|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_THROTTLE_VLV_ANG_TGT: 3.05023
+  response: 612F10562460107CF
+- expected_values:
+    X1_THROTTLE_VLV_ANG_TGT: 3.07465
+  response: 612F10562460107DF
+- expected_values:
+    X1_THROTTLE_VLV_ANG_TGT: 3.12347
+  response: 612F10562460107FF

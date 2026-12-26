@@ -1,0 +1,8 @@
+command_id: 6F1.612.225807|e=12,fc=1,f=2013-
+test_cases:
+- expected_values:
+    X1_FACTOR_LAMBDA_CTRL_1: 1.20164
+  response: 612F10562580799CE
+- expected_values:
+    X1_FACTOR_LAMBDA_CTRL_1: 1.2071
+  response: 612F1056258079A81
