@@ -4,5 +4,5 @@ test_cases:
     X1_VSS_INSTR: 0
   response: 60DF10562D2400000
 - expected_values:
-    X1_VSS_INSTR: 85
-  response: 60DF10562D2400055
+    X1_VSS_INSTR: 100
+  response: 60DF10562D2400064
