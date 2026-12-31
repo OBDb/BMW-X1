@@ -7,5 +7,8 @@ test_cases:
     X1_BOOST_P: 104.01562
   response: 612F1056242053402
 - expected_values:
+    X1_BOOST_P: 111.94531
+  response: 612F10562420537F9
+- expected_values:
     X1_BOOST_P: 181.89062
   response: 612F1056242055AF2
